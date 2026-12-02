@@ -1,4 +1,4 @@
-# complete_Proof.pdf
+# Complete_Proof.pdf (updating)
 This pdf contains the complete proof of the paper, the additional experiments, the background of structured sampling, and the notation table.
 
 
